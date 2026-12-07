@@ -1,0 +1,81 @@
+name: Bug Report
+description: Report a bug, crash, or accessibility/screen-reader issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. If you're using a screen reader or keyboard-only workflow and facing a hurdle, please include that below; accessibility regressions are treated as first-class bugs.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug and what you expected to happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: How can I trigger the issue?
+      placeholder: |
+        1. Launch the app / open the page
+        2. Press '...' or run '...'
+        3. Observe '...'
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS
+        - Linux
+        - Other / Web
+    validations:
+      required: true
+
+  - type: dropdown
+    id: screen-reader
+    attributes:
+      label: Screen Reader / Assistive Tech (if applicable)
+      options:
+        - None / Not applicable
+        - NVDA
+        - JAWS
+        - Windows Narrator
+        - VoiceOver
+        - Orca
+        - Other (please specify below)
+
+  - type: input
+    id: version
+    attributes:
+      label: App / Repo Version or Commit
+      description: e.g. v0.1.0, release zip, or git commit hash
+
+  - type: markdown
+    attributes:
+      value: |
+        <details>
+        <summary>How to capture screen-reader speech logs (optional)</summary>
+
+        - **NVDA**: Open the Log Viewer with `NVDA+F1` (or enable `NVDA Menu -> Tools -> Speech Viewer` to copy spoken output).
+        - **JAWS**: Press `Insert+Space`, then `H` to open Speech History and copy recent announcements.
+        - **VoiceOver (macOS)**: Press `VO+Shift+C` to copy the last spoken phrase.
+        - **Orca**: Run `orca --debug` from a terminal to capture speech/event logs.
+
+        </details>
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, attachments, or extra context
+      description: Paste error output, screen-reader speech/braille logs, or drag-and-drop screenshots/attachments here. If attaching a screenshot is a barrier, full text output is completely fine (or feel free to use an AI/LLM tool to help capture one for sighted collaborators).
+      placeholder: "Paste logs, speech output, or drag-and-drop screenshots/attachments here..."
