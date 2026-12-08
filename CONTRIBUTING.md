@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for taking the time to contribute; the [Open Source Spirit](https://opensource.org/ "Open Source Initiative — open-source definition and standards") is what I rely on to keep these projects going in an effort to ensure they are maintained alongside other full-time responsibilities, while also remaining available to all.
+Thanks for taking the time to contribute; the [Open Source Spirit](https://opensource.org/ "Open Source Initiative: open-source definition and standards") is what I rely on to keep these projects going in an effort to ensure they are maintained alongside other full-time responsibilities, while also remaining available to all.
 
 Most of my projects are built around accessibility needs, thanks to the circumstantial UX advantage and the sad truth that most things built in this area are done without consulting the end-users who would benefit from them most. Even for the ones that aren't accessibility-focused, inclusive design using WOE (Write Once, for Everyone) is the core of my development principles. A **must-have**, not a **could-have**. This is one key guideline I expect all contributors to honor, and therefore the first thing inspected in any PR.
 
@@ -18,7 +18,7 @@ Speaking of expectations:
 
 To define accessibility, we here refer specifically to blind and low-vision screen-reader accessibility. Other accessibility fixes are 100% welcome as well, as long as they are well explained. We use screen-reader accessibility as our primary target because this is what I have experience with.
 
-So if you use a screen reader (NVDA, JAWS, Narrator, VoiceOver, Orca), Braille display, or keyboard-only navigation and something fights you, that is a bug worth filing—even if it seems minor. Every user-facing change should preserve:
+So if you use a screen reader (NVDA, JAWS, Narrator, VoiceOver, Orca), Braille display, or keyboard-only navigation and something fights you, that is a bug worth filing, even if it seems minor. Every user-facing change should preserve:
 
 - Clear, descriptive labels and accessible names on all controls
 - Full keyboard navigation without focus traps or mouse-only actions
