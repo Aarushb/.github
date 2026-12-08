@@ -24,7 +24,4 @@ My primary accessibility target is **blind and low-vision screen-reader and keyb
 
 ## Reporting Accessibility Barriers
 
-If you use a screen reader, Braille display, or keyboard-only workflow and hit a barrier in any of my projects, please report it—accessibility regressions are treated as first-class bugs:
-
-- **Preferred**: Open an issue using the repository's **Bug Report** form, which includes dropdowns for OS and screen reader plus instructions for capturing speech logs.
-- **Direct Contact**: Email `aarush.bhat04@gmail.com` or see [SUPPORT.md](./SUPPORT.md) for troubleshooting and escalation steps.
+Please see [SUPPORT.md](./SUPPORT.md) for troubleshooting and escalation steps.
