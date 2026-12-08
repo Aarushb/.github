@@ -14,4 +14,9 @@
 
 ## AI Usage
 
-- [ ] No AI/LLM tools were used, OR any AI/LLM assistance is cited below (which files/features, and reviewed thoroughly in my own words)
+Check one:
+
+- [ ] No AI/LLM tools were used
+- [ ] AI/LLM tools were used, details below, and I reviewed and understand all of it
+
+<!-- If used: which files or features (or "throughout"). Model and parameters are optional. -->
