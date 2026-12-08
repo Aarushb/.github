@@ -3,7 +3,7 @@
 If you're stuck setting up, using, or contributing to one of my projects, here's the fastest way to get help:
 
 1. Check the README and `docs/` folder in the specific repository for setup steps, keyboard shortcuts, and known quirks.
-2. Search existing [Issues](../../issues) (and Discussions, if enabled on that repo) to see if someone else already ran into the same behavior.
+2. Search the existing issues on that repository's Issues tab (and Discussions, if enabled on that repo) to see if someone else already ran into the same behavior.
 3. Open a new Issue using the bug report or question form. Including your OS version, screen reader (if using one), and any console/log output helps narrow things down quickly.
 
 ## Unresponsive PRs or Issues

@@ -32,7 +32,7 @@ So if you use a screen reader (NVDA, JAWS, Narrator, VoiceOver, Orca), Braille d
 
 ## Reporting Bugs & Suggesting Features
 
-- Check existing [GitHub Issues](../../issues) first to avoid duplicates.
+- Check the existing issues on that repository's Issues tab first to avoid duplicates.
 - When filing a bug, include your OS, screen reader (if applicable), and steps to reproduce. The issue forms will prompt you for these automatically.
 
 ## Submitting Pull Requests
