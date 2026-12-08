@@ -4,7 +4,7 @@
 
 Inclusive design is a core architectural requirement across my repositories, built around **WOE (Write Once, for Everyone)**: one application designed so blind, low-vision, keyboard-only, and sighted users can use the same tool without separate isolating workarounds or half-baked retrofitted wrappers.
 
-My primary accessibility target is **blind and low-vision screen-reader and keyboard-first usability**, because that is what I have firsthand experience with; while other accessibility improvements (motor, cognitive, color/contrast, captions) are always welcome when well explained.
+My primary accessibility target is **blind and low-vision screen-reader and keyboard-first usability**, because that is what I have firsthand experience with, while other accessibility improvements (motor, cognitive, color/contrast, captions) are always welcome when well explained.
 
 ## Supported Environments & Standards
 
