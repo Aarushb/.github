@@ -2,18 +2,15 @@
 
 Thanks for taking the time to contribute; the [Open Source Spirit](https://opensource.org/ "Open Source Initiative — open-source definition and standards") is what I rely on to keep these projects going in an effort to ensure they are maintained alongside other full-time responsibilities, while also remaining available to all.
 
-Most of my projects are built around accessibility needs, thanks to the circumstantial UX advantage and the sad truth that most things built in this area are done without consulting the end-users who would benefit from them most. Even for the ones that aren't accessibility-focused, inclusive design using:
+Most of my projects are built around accessibility needs, thanks to the circumstantial UX advantage and the sad truth that most things built in this area are done without consulting the end-users who would benefit from them most. Even for the ones that aren't accessibility-focused, inclusive design using WOE (Write Once, for Everyone) is the core of my development principles. A **must-have**, not a **could-have**. This is one key guideline I expect all contributors to honor, and therefore the first thing inspected in any PR.
 
 <details>
-<summary>WOE (Click to expand)</summary>
+<summary>What WOE means in practice</summary>
 
-- **Write Once, for Everyone**
 - Not a dedicated app for disabled users, and not one that isolates them.
 - One app for as many people as possible to use—baked into the system rather than retrofitted, so that we all may eat at the same table.
 
 </details>
-
-is the core of my development principles. A **must-have**, not a **could-have**. This is one key guideline I expect all contributors to honor, and therefore the first thing inspected in any PR.
 
 Speaking of expectations:
 
