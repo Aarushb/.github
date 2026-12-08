@@ -46,7 +46,7 @@ So if you use a screen reader (NVDA, JAWS, Narrator, VoiceOver, Orca), Braille d
 Let us then address the [Elephant](https://github.com/google/elephant-goldfish-model "Google Elephant Goldfish model repository") in the room:
 
 - You are allowed and even encouraged, though not pressured, to use artificial intelligence in your workflows.
-- As mentioned above, however, ideas are the most valuable commodity. Therefore, we would like to see your own unique ideas in your feature request or implementation—one that you thought of or came up with and used an LLM to crystallize.
+- As mentioned above, however, ideas are the most valuable commodity. Therefore, we would like to see your own unique ideas in your feature request or implementation—ones that you thought of or came up with and used an LLM to crystallize.
 - That being said, use of AI in your code **must** be properly cited. Tell us that you used AI: if throughout, say so; if for specific subfeatures or files, mention which ones.
 - You can also tell us which model, parameters, or cite in the files themselves which parts were assisted by AI. That part is optional, and as an added bonus helps others see how models are performing.
 - Ultimately, any and all code you submit for the repo you are responsible for.
