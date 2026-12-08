@@ -16,7 +16,7 @@ Speaking of expectations:
 
 ## Accessibility Is a First-Class Requirement
 
-To define accessibility, we here refer specifically to blind and low-vision screen-reader accessibility. Other accessibility fixes are 100% welcome as well, as long as they are well explained. We use screen-reader accessibility as our primary target because this is what I have experience with.
+By accessibility, I mean specifically blind and low-vision screen-reader accessibility. Other accessibility fixes are 100% welcome as well, as long as they are well explained. I use screen-reader accessibility as the primary target because this is what I have experience with.
 
 So if you use a screen reader (NVDA, JAWS, Narrator, VoiceOver, Orca), Braille display, or keyboard-only navigation and something fights you, that is a bug worth filing, even if it seems minor. Every user-facing change should preserve:
 
@@ -39,15 +39,15 @@ So if you use a screen reader (NVDA, JAWS, Narrator, VoiceOver, Orca), Braille d
 3. Before opening it, run the project's test suite and any accessibility checks, and add new tests (accessibility or otherwise) for your PR.
 4. Keep commits small and focused on one logical change using [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/ "Conventional Commits v1.0.0 specification") delimiters (`feat`, `fix`, `docs`, etc.), with clear short messages.
 5. In your PR description, explain **what** changed, **why**, and **how you tested it** (including screen-reader or keyboard verification if the change touches UI or output).
-6. **Honor the License**: We all enjoy building things and the validation that comes from people approving of them. Unfortunately, especially after the emergence of certain technologies in the past few years, this has driven people to carelessly fork their own copies of source repos without even providing credit. Please do not do this; it is disrespectful to the hard work put into the project and to the ideas themselves. The repository is open source for a reason; there is nothing to reverse engineer. We welcome your contributions and would love to see your name on the contributor list. Follow the standard flow (fork, feature branch, PR); if you don't hear back, see [SUPPORT.md](./SUPPORT.md) for the escalation timeline.
+6. **Honor the License**: We all enjoy building things and the validation that comes from people approving of them. Unfortunately, especially after the emergence of certain technologies in the past few years, this has driven people to carelessly fork their own copies of source repos without even providing credit. Please do not do this; it is disrespectful to the hard work put into the project and to the ideas themselves. The repository is open source for a reason; there is nothing to reverse engineer. I welcome your contributions and would love to see your name on the contributor list. Follow the standard flow (fork, feature branch, PR); if you don't hear back, see [SUPPORT.md](./SUPPORT.md) for the escalation timeline.
 
 ## AI
 
 Let us then address the [Elephant](https://github.com/google/elephant-goldfish-model "Google Elephant Goldfish model repository") in the room:
 
 - You are allowed and even encouraged, though not pressured, to use artificial intelligence in your workflows.
-- As mentioned above, however, ideas are the most valuable commodity. Therefore, we would like to see your own unique ideas in your feature request or implementation—ones that you thought of or came up with and used an LLM to crystallize.
-- That being said, use of AI in your code **must** be properly cited. Tell us that you used AI: if throughout, say so; if for specific subfeatures or files, mention which ones.
-- You can also tell us which model, parameters, or cite in the files themselves which parts were assisted by AI. That part is optional, and as an added bonus helps others see how models are performing.
+- As mentioned above, however, ideas are the most valuable commodity. Therefore, I would like to see your own unique ideas in your feature request or implementation—ones that you thought of or came up with and used an LLM to crystallize.
+- That being said, use of AI in your code **must** be properly cited. Tell me that you used AI: if throughout, say so; if for specific subfeatures or files, mention which ones.
+- You can also tell me which model, parameters, or cite in the files themselves which parts were assisted by AI. That part is optional, and as an added bonus helps others see how models are performing.
 - Ultimately, any and all code you submit for the repo you are responsible for.
-- You are required to review LLM-generated code thoroughly and understand it. We require **your** voice in the PR to come through one way or another. You may use an LLM to help you write, but obvious LLM-isms make it clear when an LLM did the majority of the writing. Arguments about nuances and writing style will not be entertained. You may be asked to explain your rationale and justify your design choices, and should be able to articulate yourself clearly without purely LLM-generated walls of text.
+- You are required to review LLM-generated code thoroughly and understand it. I require **your** voice in the PR to come through one way or another. You may use an LLM to help you write, but obvious LLM-isms make it clear when an LLM did the majority of the writing. Arguments about nuances and writing style will not be entertained. You may be asked to explain your rationale and justify your design choices, and should be able to articulate yourself clearly without purely LLM-generated walls of text.
