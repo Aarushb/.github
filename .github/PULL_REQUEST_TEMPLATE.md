@@ -17,6 +17,7 @@
 Check one:
 
 - [ ] No AI/LLM tools were used
-- [ ] AI/LLM tools were used, details below, and I reviewed and understand all of it
+- [ ] AI/LLM tools and I wrote this together. I thoroughly reviewed all AI-assisted work and I understand it.
+- [ ] AI/LLM tools wrote most or all of this. I thoroughly reviewed all of it and I understand it.
 
-<!-- If used: which files or features (or "throughout"). Model and parameters are optional. -->
+<!-- Optional: add specifics for this PR, such as which files or features AI helped with and how. Model and parameters are optional. -->
