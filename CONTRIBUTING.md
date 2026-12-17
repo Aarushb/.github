@@ -41,6 +41,12 @@ So if you use a screen reader (NVDA, JAWS, Narrator, VoiceOver, Orca), Braille d
 5. In your PR description, explain **what** changed, **why**, and **how you tested it** (including screen-reader or keyboard verification if the change touches UI or output).
 6. **Honor the License**: We all enjoy building things and the validation that comes from people approving of them. Unfortunately, especially after the emergence of certain technologies in the past few years, this has driven people to carelessly fork their own copies of source repos without even providing credit. Please do not do this; it is disrespectful to the hard work put into the project and to the ideas themselves. The repository is open source for a reason; there is nothing to reverse engineer. I welcome your contributions and would love to see your name on the contributor list. Follow the standard flow (fork, feature branch, PR); if you don't hear back, see [SUPPORT.md](./SUPPORT.md) for the escalation timeline.
 
+## Licensing
+
+Every repository has its own `LICENSE` file, and that is the license your contribution is released under. By opening a pull request you agree that your changes go in under that same license. You keep the copyright on what you wrote (I do not ask for copyright assignment), and your name stays in the history and on the contributor list. If I ever change a project's license, I will ask every contributor whose code is in it first.
+
+Leave the license and copyright notices alone. If a project's source files start with a license header, new files get the same one, and a PR should not remove or rewrite existing headers or the `LICENSE` file. If you bring in code from somewhere else (a library, a forum answer, another project), say where it came from and under what license in your PR description, and do not add anything whose license does not fit the project's. The same goes for AI output that reproduces someone else's code.
+
 ## AI
 
 Let us then address the [Elephant](https://github.com/google/elephant-goldfish-model "Google Elephant Goldfish model repository") in the room:
